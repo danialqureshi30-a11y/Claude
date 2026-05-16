@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Food Identifier",
+    "slug": "food-identifier",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F0F"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.foodidentifier.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to identify food items and provide nutritional information.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photo library to identify food items."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0F0F"
+      },
+      "package": "com.foodidentifier.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Food Identifier to access your camera to identify food."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Food Identifier to access your photos to identify food."
+        }
+      ]
+    ]
+  }
+}
